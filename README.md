@@ -189,7 +189,7 @@ psql -U postgres -f database_setup.sql
 npm run dev
 ```
 
-🟢 Backend runs at `http://localhost:5000`
+🟢 Backend runs at `http://localhost:3000`
 
 </details>
 
