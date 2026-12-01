@@ -37,3 +37,11 @@ desktop.ini
 *.dump
 *.backup
 *.bak
+
+# Local test credentials and sensitive fixtures
+backend/testUsers.text
+
+# Local database maintenance and diagnostic scripts
+backend/fix-passwords.js
+backend/fix-payments.js
+backend/check-payment-status.js
