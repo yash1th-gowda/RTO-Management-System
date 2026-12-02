@@ -45,3 +45,12 @@ backend/testUsers.text
 backend/fix-passwords.js
 backend/fix-payments.js
 backend/check-payment-status.js
+backend/check-challans.js
+backend/test-time.js
+backend/test.txt
+backend/WORK_PENDING.md
+backend/database_setup.sql
+backend/setup-db.js
+backend/migrate-add-location.js
+frontend/WORK_STILL_PENDING.md
+frontend/bun.lockb
